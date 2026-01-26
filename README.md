@@ -65,8 +65,7 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000) to see the app.
 
 ## Video Demonstration
-
-https://us06web.zoom.us/clips/embed/UF0tnaBfQFiDAPw8xR4jCA
+[![Watch the video](https://file.zoom.us/public/file/v_0vlmP3QCyWbfc7NGeUWw/MS4zLiVxspojNaWivWV44dxgX8ReTH8rbgED9a3CVin3A3RF/gmBfx7-XQnCqho2tElnpzQ.gif)](https://us06web.zoom.us/clips/embed/UF0tnaBfQFiDAPw8xR4jCA)
 
 ## Usage
 

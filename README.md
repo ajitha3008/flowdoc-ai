@@ -64,6 +64,10 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) to see the app.
 
+## Video Demonstration
+
+<div style="position: relative; width: 100%; height: 0; padding-bottom: 56.25%;"><iframe src="https://us06web.zoom.us/clips/embed/UF0tnaBfQFiDAPw8xR4jCA" frameborder="0" allowfullscreen="allowfullscreen" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0;"></iframe></div>
+
 ## Usage
 
 1. **Sign up/Login**: Create an account or sign in
